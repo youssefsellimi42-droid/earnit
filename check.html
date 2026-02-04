@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>EarnIt – Checking Account</title>
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #0f0f1a, #1a1a2e);
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      color: white;
+    }
+
+    .box {
+      background: #111;
+      padding: 45px;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(128,0,255,0.45);
+      width: 380px;
+      text-align: center;
+    }
+
+    h2 {
+      color: #b084ff;
+      margin-bottom: 10px;
+    }
+
+    p {
+      color: #ccc;
+      font-size: 15px;
+      margin-bottom: 25px;
+    }
+
+    .progress {
+      background: #1e1e2f;
+      height: 10px;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .bar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #7f00ff, #b000ff);
+      animation: load 4s infinite;
+    }
+
+    @keyframes load {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+
+    .time {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #999;
+    }
+
+    .loader {
+      margin: 25px auto 0;
+      width: 42px;
+      height: 42px;
+      border: 4px solid #333;
+      border-top: 4px solid #b084ff;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="box">
+    <h2>Checking your account</h2>
+    <p>Your request is being processed.<br>
+    Please check your account after <b>30–45 minutes</b>.</p>
+
+    <div class="progress">
+      <div class="bar"></div>
+    </div>
+
+    <div class="time">Estimated time remaining...</div>
+
+    <div class="loader"></div>
+  </div>
+
+</body>
+</html>
